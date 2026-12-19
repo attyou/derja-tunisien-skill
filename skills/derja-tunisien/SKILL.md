@@ -1,6 +1,6 @@
 ---
 name: derja-tunisien
-description: Écrit, traduit, corrige et relit du tunisien (derja, الدارجة التونسية) en écriture arabe ou latine : textes d'app, notifications, UX writing, flyers, sous-titres. À utiliser dès que l'utilisateur parle de tunisien, derja, dialecte tunisien, tn.json, « version tunisienne », arabe tunisien, translittération, ou veut relire/traduire un texte en tunisien plutôt qu'en arabe standard, même sans dire « skill ».
+description: "Écrit, traduit, corrige et relit du tunisien (derja, الدارجة التونسية) en écriture arabe ou latine : textes d'app, notifications, UX writing, flyers, sous-titres. À utiliser dès que l'utilisateur parle de tunisien, derja, dialecte tunisien, tn.json, « version tunisienne », arabe tunisien, translittération, ou veut relire/traduire un texte en tunisien plutôt qu'en arabe standard, même sans dire « skill »."
 ---
 
 # Derja tunisien
